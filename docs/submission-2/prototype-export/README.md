@@ -1,1 +1,1 @@
-working html file as the published figma link :  E-Nena-Pahana-prototype.html 
+Offline copy: download E-Nena-Pahana-prototype.html and open it in Chrome.
