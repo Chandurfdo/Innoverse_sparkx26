@@ -1,6 +1,6 @@
 # SparkX '26 – Submission 2 (Team Innoverse)
 
-**Study Go – AI-Assisted Teacher Co-Design and Adaptive STEM Learning Platform**
+**E - Nena Pahana – AI-Assisted Teacher Co-Design and Adaptive STEM Learning Platform**
 
 - Clickable prototype: https://bug-prior-72697394.figma.site
 - PDF: SparkX26_S2_Innoverse.pdf
