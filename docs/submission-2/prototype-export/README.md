@@ -8,5 +8,5 @@
 3. Double-click the downloaded file to open it in Chrome or Edge. No install or internet needed.
 4. On the login page, click **Try as Teacher** or **Try as Student**.
 
-Live prototype: https://bug-prior-72697394.figma.site
+Pdf walkthrough  : https://github.com/Chandurfdo/Innoverse_sparkx26/tree/main/docs/submission-2/prototype-export
 Screen-by-screen walkthrough: `../walkthrough/`
