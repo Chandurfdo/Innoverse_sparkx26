@@ -9,4 +9,5 @@
 4. On the login page, click **Try as Teacher** or **Try as Student**.
 
 Pdf walkthrough  : https://github.com/Chandurfdo/Innoverse_sparkx26/tree/main/docs/submission-2/prototype-export
+
 Screen-by-screen walkthrough: `../walkthrough/`
